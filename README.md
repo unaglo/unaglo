@@ -1,4 +1,4 @@
-# Hi, I'm unaglo
+# Hi, I'm Aiden
 
 High school student focused on Computer Engineering and Aerospace Engineering. Building hardware and software projects in autonomous systems, embedded electronics, and aerospace.
 
