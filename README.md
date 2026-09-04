@@ -1,6 +1,6 @@
 # Hi, I'm Aiden
 
-High school student focused on Computer Engineering and Aerospace Engineering. Building hardware and software projects in autonomous systems, embedded electronics, and aerospace.
+High school student focused on Computer Engineering and Mechinical Engineering. Building hardware and software projects in autonomous systems, embedded electronics, and more.
 
 ## Current Projects
 
@@ -11,7 +11,7 @@ High school student focused on Computer Engineering and Aerospace Engineering. B
 
 ## Interests
 
-Embedded systems · Computer vision · RF communications · Spacecraft design · Semiconductor devices · Cybersecurity
+Embedded systems · Computer vision · RF communications · Aerospace · Semiconductor devices · Cybersecurity
 
 ## Contact
 
